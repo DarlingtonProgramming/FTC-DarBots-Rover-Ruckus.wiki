@@ -7,3 +7,5 @@ This guide helps to define the names of the sensors in Java programming.
 `rackMotor`, `dumperServo`
 ### Collecting System:
 `collectorMotor`, `collectorServo`, `linearApproachMotor`
+### Color Sensoring System(Autonomous):
+`color1`, `colorServo`
