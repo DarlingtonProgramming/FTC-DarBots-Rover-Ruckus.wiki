@@ -1,1 +1,1 @@
-[Darlington School](https://www.darlingtonschool.org)&copy;2018-2019, all rights reserved.
+[Darlington School](https://www.darlingtonschool.org) &copy; 2018-2019, all rights reserved.
