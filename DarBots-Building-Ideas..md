@@ -1,0 +1,1 @@
+[A smart hook](https://twitter.com/i/status/1053676780329099264)
