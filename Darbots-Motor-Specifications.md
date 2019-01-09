@@ -7,4 +7,4 @@
 |Rev Core Hex Motor|288|2.08(125)|72:1|5mm hex shafts|12V|3.2|-|4.4|
 |Rev HD Hex Motor|1120|2.5(150)|40:1|5mm hex shafts|12V|4.2|0.4|8.5|
 |Rev HD Hex Motor|560|5(300)|20:1|5mm hex shafts|12V|2.1|0.4|8.5|
-|5202 Series Yellow Jacket Planetary Gear Motor|28|19.167(1150)|5.2:1|6mm D|12V|0.775|0.4|11.5|
+|5202 Series Yellow Jacket Planetary Gear Motor|28|19.167(1150)|5.2:1|6mm D|12V|0.775|0.25|9.2|
